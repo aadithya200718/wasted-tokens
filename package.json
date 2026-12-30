@@ -1,0 +1,12 @@
+{
+  "name": "wasted-tokens",
+  "version": "0.1.0",
+  "description": "See what your coding agent's failed attempts cost you. Reads Claude Code and Codex logs locally and makes a report card.",
+  "type": "module",
+  "bin": { "wasted-tokens": "bin/wasted-tokens.js" },
+  "files": ["bin", "src", "skills"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["claude-code", "codex", "tokens", "cost", "cli", "ai-agents"],
+  "license": "MIT"
+}
